@@ -1,0 +1,16 @@
+{
+  "name": "quote-terms",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node 20 CLI that turns a quote total into paste-ready freelance terms: deposit schedule, validity window, late-fee clause, revision cap.",
+  "type": "module",
+  "bin": {
+    "quote-terms": "./quote-terms.mjs"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "example": "node quote-terms.mjs --example"
+  }
+}
